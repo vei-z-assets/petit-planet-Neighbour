@@ -1,0 +1,322 @@
+{
+  "m_Shader": {
+    "m_FileID": 1,
+    "m_PathID": 4023154728163950530,
+    "Name": "",
+    "IsNull": false
+  },
+  "m_SavedProperties": {
+    "m_TexEnvs": {
+      "_BaseMap": {
+        "m_Texture": {
+          "m_FileID": 2,
+          "m_PathID": -4363823890760811464,
+          "Name": "NPC_16Queke_face_d",
+          "IsNull": false
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_BaseMap1": {
+        "m_Texture": {
+          "m_FileID": 0,
+          "m_PathID": 0,
+          "Name": "",
+          "IsNull": true
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_BaseMap2": {
+        "m_Texture": {
+          "m_FileID": 0,
+          "m_PathID": 0,
+          "Name": "",
+          "IsNull": true
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_BumpMap": {
+        "m_Texture": {
+          "m_FileID": 0,
+          "m_PathID": 0,
+          "Name": "",
+          "IsNull": true
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_DiffuseColorRampAtlas": {
+        "m_Texture": {
+          "m_FileID": 3,
+          "m_PathID": 919646865588652679,
+          "Name": "NPC_16Queke_DiffuseColor_linear_rampAtlas",
+          "IsNull": false
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_ExpressionTwinkleMap": {
+        "m_Texture": {
+          "m_FileID": 4,
+          "m_PathID": 7707606615545633189,
+          "Name": "NPC_16Queke_face_noeye_exp",
+          "IsNull": false
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_LayerTextureUVRemapMap": {
+        "m_Texture": {
+          "m_FileID": 0,
+          "m_PathID": 0,
+          "Name": "",
+          "IsNull": true
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_MaskMap": {
+        "m_Texture": {
+          "m_FileID": 5,
+          "m_PathID": -5699635977376008046,
+          "Name": "NPC_16Queke_face_s",
+          "IsNull": false
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_RimVisibilityRampAtlas": {
+        "m_Texture": {
+          "m_FileID": 6,
+          "m_PathID": 562957189853291243,
+          "Name": "RimVisibilityCharacter_linear_rampAtlas",
+          "IsNull": false
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "_ShadowGradientMap": {
+        "m_Texture": {
+          "m_FileID": 7,
+          "m_PathID": -3509412258966853879,
+          "Name": "P_bare_face_shadowGradient",
+          "IsNull": false
+        },
+        "m_Scale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "m_Offset": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      }
+    },
+    "m_Ints": {},
+    "m_Floats": {
+      "_AOIntensity": 1.0,
+      "_BaseGroup": 0.0,
+      "_BaseMapClipAlpha": 0.5,
+      "_BaseMapClipON": 0.0,
+      "_BlendMode": 0.0,
+      "_BlendModeSettings": 0.0,
+      "_CharacterDeocclusionDitherON": 0.0,
+      "_CharacterDocButton0": 0.0,
+      "_CharacterIndex": 0.0,
+      "_CharacterLightingDocButton0": 0.0,
+      "_CharacterMaterialPreset": 1.0,
+      "_CircleDitherScale": 1.0,
+      "_CommonDocButton0": 0.0,
+      "_CullMode": 2.0,
+      "_CullModeOutline": 1.0,
+      "_DiffuseColorRampID": 1.0,
+      "_DiffuseColorRampID1": 1.0,
+      "_DiffuseColorRampID2": 0.0,
+      "_DiffuseColorRampID3": 3.0,
+      "_DiffuseColorRampID4": 5.0,
+      "_DitherMaskON": 0.0,
+      "_DitherMaskRate": 0.0,
+      "_DstBlend": 0.0,
+      "_EditorOnlyGroup": 0.0,
+      "_EnableBaseColorAlphaMask": 0.0,
+      "_EnableExpression": 1.0,
+      "_EnableGradientBasedShadow": 0.0,
+      "_EnableLayeredTexture": 0.0,
+      "_EnableOutline": 1.0,
+      "_EnableOutlineZOffset": 0.0,
+      "_EnableShadowCasterPass": 1.0,
+      "_ExpressionTwinkleBlendMode": 0.0,
+      "_ExpressionTwinkleEmissionIntensity": 0.0,
+      "_ExpressionTwinkleIntensity": 0.0,
+      "_EyeWireGroup": 0.0,
+      "_EyeWireLeftDisappear": 0.0,
+      "_EyeWireRightDisappear": 0.0,
+      "_ForceEnableMotionVectorPass": 1.0,
+      "_GradientBasedShadowUseUV2": 0.0,
+      "_IsSkin": 0.0,
+      "_LayerBlendMode1": 0.0,
+      "_LayerBlendMode2": 0.0,
+      "_LayerDisableTextureUVRepeat1": 0.0,
+      "_LayerTextureQuadrantUsed1": 1.0,
+      "_LayerTextureQuadrantUsed2": 0.0,
+      "_LayerTextureUVFromUVRemapMap": 1.0,
+      "_LayerTextureUseUV2": 1.0,
+      "_LayeredTextureBakeUV1Button": 0.0,
+      "_LayeredTextureDocButton0": 0.0,
+      "_LightingGroup": 0.0,
+      "_OutlineGlobalZOffset": 0.0,
+      "_OutlineScale": 0.003,
+      "_OutlineUseNormalDir": 0.0,
+      "_PolygonOffsetFactor": 0.0,
+      "_PolygonOffsetUnit": 0.0,
+      "_ReadMask": 255.0,
+      "_RenderStateSetting": 0.0,
+      "_RimVisibilityRampID": 5.0,
+      "_Specular": 0.5,
+      "_SrcBlend": 1.0,
+      "_StencilComp": 8.0,
+      "_StencilPassOp": 0.0,
+      "_StencilRef": 67.0,
+      "_UseSourceLightDirection_PVOverride": 0.0,
+      "_ZWrite": 1.0
+    },
+    "m_Colors": {
+      "_BaseColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "_BaseColor1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "_BaseColor2": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "_CharacterSizeInverse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "_CharacterSphericalCenterPosition": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      },
+      "_EmissionColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "_FaceForwardDirection": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      },
+      "_FaceForwardDirection_PVOverride": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      },
+      "_FaceRightDirection_PVOverride": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      },
+      "_OutlineColor": {
+        "r": 0.2,
+        "g": 0.1882353,
+        "b": 0.23921569,
+        "a": 1.0
+      },
+      "_PVIdColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "_PVLightColor": {
+        "r": 1.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "_PVShadowColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    }
+  },
+  "m_Name": "NPC_16Queke_face_mat",
+  "Name": "NPC_16Queke_face_mat"
+}
